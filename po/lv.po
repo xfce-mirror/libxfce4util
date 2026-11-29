@@ -23,7 +23,7 @@ msgstr ""
 #: libxfce4util/xfce-fileutils.c:162
 #, c-format
 msgid "Error creating directory '%s': %s"
-msgstr "Kļūda, veidojot direktoriju „%s”: %s"
+msgstr "Kļūda, veidojot mapi „%s”: %s"
 
 #: libxfce4util/xfce-license.c:43
 msgid ""
