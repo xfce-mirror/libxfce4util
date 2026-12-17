@@ -1,29 +1,29 @@
 # SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the PACKAGE package.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the libxfce4util.master package.
 # 
 # Translators:
 # Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2009
 msgid ""
 msgstr ""
 "Project-Id-Version: Libxfce4util\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2013-07-02 22:35+0200\n"
-"PO-Revision-Date: 2017-09-19 18:02+0000\n"
-"Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>\n"
-"Language-Team: Kazakh (http://www.transifex.com/xfce/libxfce4util/language/kk/)\n"
+"Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
+"POT-Creation-Date: 2023-05-30 00:46+0200\n"
+"PO-Revision-Date: 2013-07-02 20:35+0000\n"
+"Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2009\n"
+"Language-Team: Kazakh (http://app.transifex.com/xfce/libxfce4util/language/kk/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: kk\n"
 "Plural-Forms: nplurals=2; plural=(n!=1);\n"
 
-#: ../libxfce4util/xfce-fileutils.c:153
+#: libxfce4util/xfce-fileutils.c:162
 #, c-format
 msgid "Error creating directory '%s': %s"
-msgstr "'%s' бумасын жасау қатесі: %s"
+msgstr "«%s» бумасын жасау қатесі: %s"
 
-#: ../libxfce4util/xfce-license.c:37
+#: libxfce4util/xfce-license.c:43
 msgid ""
 " Redistribution and use in source and binary forms, with or without\n"
 " modification, are permitted provided that the following conditions\n"
@@ -45,9 +45,9 @@ msgid ""
 " THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT\n"
 " (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF\n"
 " THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n"
-msgstr "Қайта тарату мен бастапқы кодтар мен бинарлы түрінде қолдану,\nтүрлендіріп, немесе онсыз, тек келесі шарттар орындалғанда ғана\nрұқсат етіледі:\n 1. Бастапқы кодты қайта тарату кезінде жоғарыда айтылған авторлық құқық жөніндегі\n     ескерту, осы шарттар тізімі мен төмендегі кепілдемеден бас тарту сақталуы тиіс.\n 2. Бинарлы кодты қайта тарату кезінде құжаттама және/немесе басқа қоса таратылатын\n     материалдар ішінде жоғарыда айтылған авторлық құқық жөніндегі ескерту\n     осы шарттар тізімі мен төмендегі кепілдемеден бас тарту сақталуы тиіс.\n\n БҰЛ БАҒДАРЛАМАЛЫҚ ҚАМТАМА АВТОРЛЫҚ ҚҰҚЫҚ ИЕСІ НЕ БАСҚА ЖАҚТАРМЕН 'БАР ТҮРІНДЕ' ҰСЫНЫЛАДЫ,\n ЖӘНЕ ДЕ ОҒАН ЕШҚАНДАЙ НАҚТЫ АЙТЫЛҒАН НЕ АЙТЫЛМАҒАН КЕПІЛДЕМЕ БЕРІЛМЕЙДІ, ОНЫҢ ІШІНДЕ \n КОММЕРЦИЯЛЫҚ ҚҰНДЫЛЫҚ ПЕН ТҮПКІ МАҚСАТҚА ЖАРАМДЫЛЫҒЫ ҮШІН ДЕ, БІРАҚ ОСЫЛАРМЕН ШЕКТЕЛМЕЙДІ.\n ЕГЕР СӘЙКЕС КЕЛЕТІН ЗАҢ ТАЛАП ЕТПЕСЕ, НЕ АУЫЗША КЕЛІСІМ ЖАСАЛМАСА, ЕШБІР ЖАҒДАЙДА\n АВТОРЛЫҚ ҚҰҚЫҚТЫҢ БІРДЕ-БІР ИЕСІ НЕ БАСҚА, ЖОҒАРЫДА АЙТЫЛҒАНҒА СӘЙКЕС, БАҒДАРЛАМАНЫ\n ТҮРЛЕНДІРІП ЖӘНЕ/НЕМЕСЕ ОНЫ ҚАЙТА ТАРАТА АЛАТЫН ЖАҚ, ЖАУАПҚА ТАРТЫЛМАЙДЫ, СОНЫҢ ІШІНДЕ ЖАЛПЫ,\n КЕЗДЕЙСОҚ, АРНАЙЫ НЕ САЛДАРЫНАН ПАЙДА БОЛҒАН ШЫҒЫНДАРҒА, БАҒДАРЛАМАНЫ ҚОЛДАНУ НЕ ҚОЛДАНА\n АЛМАУЫ НӘТИЖЕСІНДЕ (ОНЫҢ ІШІНДЕ АҚПАРАТТЫ ЖОҒАЛТУ, АҚПАРАТТЫҢ ЗАҚЫМДАНУЫ, СІЗ НЕ ҮШІНШІ ЖАҚТАР\n КЕСІРІНЕН АҚПАРАТТЫ ЖОҒАЛТУ, БАҒДАРЛАМАНЫҢ БАСҚА БАҒДАРЛАМАЛАРМЕН БІРГЕ ЖҰМЫС ІСТЕУГЕ БАС ТАРТУЫ,\n БІРАҚ ОСЫЛАРМЕН ШЕКТЕЛМЕЙДІ), ЕГЕР ОНДАЙ ИЕСІ НЕ БАСҚА ЖАҚ ОНДАЙ ШЫҒЫНДАР ТУРАЛЫ ЕСКЕРТІЛГЕН БОЛСА ДА.\n"
+msgstr " Бастапқы код және екілік пішім түрінде өзгертіп немесе өзгертпей\n қайта таратуға және қолдануға төмендегі шарттар орындалған\n жағдайда рұқсат етіледі:\n\n 1. Бастапқы кодты қайта таратқанда жоғарыдағы авторлық құқық туралы\n    ескертуді, осы шарттар тізімін және төмендегі жауапкершіліктен бас тарту мәтінін сақтау керек.\n 2. Екілік пішімде қайта таратқанда таратылыммен бірге берілетін құжаттамада\n    және/немесе басқа материалдарда жоғарыдағы авторлық құқық туралы ескертуді,\n    осы шарттар тізімін және төмендегі жауапкершіліктен бас тарту мәтінін келтіру керек.\n\n АВТОР БҰЛ БАҒДАРЛАМАЛЫҚ ҚАМТАМАНЫ «БАР ҚАЛПЫНДА» ҰСЫНАДЫ ЖӘНЕ ЕШҚАНДАЙ\n ТІКЕЛЕЙ НЕМЕСЕ ЖАНАМА КЕПІЛДІК БЕРМЕЙДІ. ОҒАН САТУҒА ЖАРАМДЫЛЫҚ ЖӘНЕ БЕЛГІЛІ БІР\n МАҚСАТҚА САЙ БОЛУ ТУРАЛЫ ЖАНАМА КЕПІЛДІКТЕР ДЕ КІРЕДІ, БІРАҚ ТІЗІМ БҰЛАРМЕН ШЕКТЕЛМЕЙДІ.\n АВТОР ОСЫ БАҒДАРЛАМАЛЫҚ ҚАМТАМАНЫ ҚОЛДАНУДАН ҚАНДАЙ ДА БІР ЖОЛМЕН ТУЫНДАҒАН\n ТІКЕЛЕЙ, ЖАНАМА, КЕЗДЕЙСОҚ, АРНАЙЫ, ЖАЗАЛАУ СИПАТЫНДАҒЫ НЕМЕСЕ САЛДАРЛЫҚ ЗАЛАЛ ҮШІН\n ЕШБІР ЖАҒДАЙДА ЖАУАП БЕРМЕЙДІ. БҰҒАН БАЛАМА ТАУАРЛАР НЕМЕСЕ ҚЫЗМЕТТЕР САТЫП АЛУ,\n ПАЙДАЛАНУ МҮМКІНДІГІНЕН, ДЕРЕКТЕРДЕН НЕМЕСЕ ПАЙДАДАН АЙЫРЫЛУ, ІСКЕРЛІК ҚЫЗМЕТТІҢ ҮЗІЛУІ\n КІРЕДІ, БІРАҚ ТІЗІМ БҰЛАРМЕН ШЕКТЕЛМЕЙДІ. БҰЛ ЗАЛАЛДЫҢ СЕБЕБІНЕ, ЖАУАПКЕРШІЛІКТІҢ НЕГІЗІНЕ\n (ШАРТ, КІНӘСІЗ ЖАУАПКЕРШІЛІК НЕМЕСЕ ҚҰҚЫҚ БҰЗУ, СОНЫҢ ІШІНДЕ АБАЙСЫЗДЫҚ) ҚАРАМАСТАН,\n ТІПТІ АВТОРҒА ОСЫНДАЙ ЗАЛАЛДЫҢ БОЛУЫ МҮМКІН ЕКЕНІ ЕСКЕРТІЛГЕН ЖАҒДАЙДА ДА ҚОЛДАНЫЛАДЫ.\n"
 
-#: ../libxfce4util/xfce-license.c:66
+#: libxfce4util/xfce-license.c:72
 msgid ""
 "This program is free software; you can redistribute it and/or modify it\n"
 "under the terms of the GNU General Public License as published by the Free\n"
@@ -62,9 +62,9 @@ msgid ""
 "You should have received a copy of the GNU General Public License along with\n"
 "this program; if not, write to the Free Software Foundation, Inc., 51 Franklin\n"
 "Street, Fifth Floor, Boston, MA 02110-1301, USA.\n"
-msgstr "Бұл бағдарлама еркін бағдарламалық қамтамаға жатады; сіз оны\nFree Software Foundation шығарған GNU General Public License 2 нұсқасы,\nнемесе (таңдауыңызша) кез-келген кейін шыққан нұсқасының аясында\nеркін тарата не/және өзгерте аласыз.\nБұл бағдарлама пайдалы болады деген сеніммен таратылады, бірақ\nЕШҚАНДАЙ КЕПІЛДЕМЕ берілмейді; КОММЕРЦИЯЛЫҚ ҚҰНДЫЛЫҚ немесе\nбелгілі бір МАҚСАТТАРҒА СӘЙКЕС КЕЛЕТІНІ үшін де.\nКөбірек білу үшін GNU General Public License қараңыз.\n\nСіз осы бағдарламамен бірге GNU General Public License көшірмесін алуыңыз\nкерек еді; олай болмаса, Free Software Foundation, Inc. ұйымына хабарласыңыз,\n51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA\n"
+msgstr "Бұл бағдарлама — еркін бағдарламалық қамтама. Оны Free Software Foundation\nжариялаған GNU General Public License лицензиясының 2-нұсқасының\nнемесе қалауыңыз бойынша кез келген кейінгі нұсқасының шарттарына\nсәйкес қайта таратуға және/немесе өзгертуге болады.\n\nБұл бағдарлама пайдалы болады деген үмітпен таратылады, бірақ\nЕШҚАНДАЙ КЕПІЛДІК БЕРІЛМЕЙДІ. Тіпті САТУҒА ЖАРАМДЫЛЫҒЫНА немесе БЕЛГІЛІ БІР\nМАҚСАТҚА САЙ БОЛУЫНА жанама кепілдік те берілмейді. Толық ақпаратты\nGNU General Public License лицензиясынан қараңыз.\n\nОсы бағдарламамен бірге GNU General Public License лицензиясының көшірмесін\nалуыңыз керек еді. Алмасаңыз, мына адреске жазыңыз: Free Software Foundation, Inc.,\n51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.\n"
 
-#: ../libxfce4util/xfce-license.c:88
+#: libxfce4util/xfce-license.c:94
 msgid ""
 "This library is free software; you can redistribute it and/or\n"
 "modify it under the terms of the GNU Library General Public\n"
@@ -80,19 +80,18 @@ msgid ""
 "License along with this library; if not, write to the \n"
 "Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, \n"
 "Boston, MA 02110-1301  USA.\n"
-msgstr "Бұл бағдарламалық кітапхана еркін бағдарламалық қамтамаға жатады; сіз оны\nFree Software Foundation шығарған GNU Library General Public License 2 нұсқасы,\nнемесе (таңдауыңызша) кез-келген кейін шыққан нұсқасының аясында\nеркін тарата не/және өзгерте аласыз.\nБұл бағдарламалық кітапхана пайдалы болады деген сеніммен таратылады, бірақ\nЕШҚАНДАЙ КЕПІЛДЕМЕ берілмейді; КОММЕРЦИЯЛЫҚ ҚҰНДЫЛЫҚ немесе\nбелгілі бір МАҚСАТТАРҒА СӘЙКЕС КЕЛЕТІНІ үшін де.\nКөбірек білу үшін GNU Library General Public License қараңыз.\n\nСіз осы бағдарламамен бірге GNU Library General Public License көшірмесін алуыңыз\nкерек еді; олай болмаса, Free Software Foundation, Inc. ұйымына хабарласыңыз,\n51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA\n"
+msgstr "Бұл кітапхана — еркін бағдарламалық қамтама. Оны Free Software Foundation\nжариялаған GNU Library General Public License лицензиясының 2-нұсқасының\nнемесе қалауыңыз бойынша кез келген кейінгі нұсқасының шарттарына\nсәйкес қайта таратуға және/немесе өзгертуге болады.\n\nБұл кітапхана пайдалы болады деген үмітпен таратылады, бірақ\nЕШҚАНДАЙ КЕПІЛДІК БЕРІЛМЕЙДІ. Тіпті САТУҒА ЖАРАМДЫЛЫҒЫНА немесе БЕЛГІЛІ БІР\nМАҚСАТҚА САЙ БОЛУЫНА жанама кепілдік те берілмейді. Толық ақпаратты\nGNU Library General Public License лицензиясынан қараңыз.\n\nОсы кітапханамен бірге GNU Library General Public License лицензиясының көшірмесін\nалуыңыз керек еді. Алмасаңыз, мына адреске жазыңыз:\nFree Software Foundation, Inc.,\n51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.\n"
 
-#: ../libxfce4util/xfce-posix-signal-handler.c:132
+#: libxfce4util/xfce-posix-signal-handler.c:145
 #, c-format
 msgid "pipe() failed: %s"
-msgstr "pipe() сәтсіз: %s"
+msgstr "pipe() шақыруы сәтсіз аяқталды: %s"
 
-#: ../libxfce4util/xfce-posix-signal-handler.c:205
-#, c-format
+#: libxfce4util/xfce-posix-signal-handler.c:218
 msgid "xfce_posix_signal_handler_init() must be called first"
-msgstr "xfce_posix_signal_handler_init() бірінші шақырылуы тиіс"
+msgstr "Алдымен xfce_posix_signal_handler_init() функциясын шақыру керек"
 
-#: ../libxfce4util/xfce-posix-signal-handler.c:231
+#: libxfce4util/xfce-posix-signal-handler.c:244
 #, c-format
 msgid "sigaction() failed: %s\n"
-msgstr "sigaction() сәтсіз: %s\n"
+msgstr "sigaction() шақыруы сәтсіз аяқталды: %s\n"
