@@ -20,7 +20,7 @@ msgstr ""
 #: libxfce4util/xfce-fileutils.c:162
 #, c-format
 msgid "Error creating directory '%s': %s"
-msgstr "Error in directōriō creandō '%s': %s"
+msgstr "Error in dīrēctōriō '%s' creandō: %s"
 
 #: libxfce4util/xfce-license.c:43
 msgid ""
